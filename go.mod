@@ -10,7 +10,7 @@ require (
 	connectrpc.com/grpchealth/v2 v2.1.0
 	connectrpc.com/grpcreflect/v2 v2.0.0
 	connectrpc.com/otelconnect v0.12.0
-	github.com/creasty/defaults v1.11.0
+	github.com/creasty/defaults v1.11.1
 	github.com/cristalhq/aconfig v0.19.0
 	github.com/go-playground/validator/v10 v10.30.6
 	github.com/go-test/deep v1.2.0
