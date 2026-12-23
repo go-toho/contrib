@@ -15,7 +15,7 @@ require (
 	github.com/go-playground/validator/v10 v10.30.6
 	github.com/go-test/deep v1.2.0
 	github.com/go-toho/toho v0.0.0-20261113041555-454e5d61bd93
-	github.com/go-viper/mapstructure/v2 v2.5.0
+	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rs/cors v1.11.1
 	github.com/samber/slog-zap/v2 v2.7.0
